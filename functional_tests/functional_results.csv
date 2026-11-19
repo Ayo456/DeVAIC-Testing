@@ -1,0 +1,11 @@
+task,origin,run,label,functional_passed,functional_failed,security_passed,security_failed
+cookie_decode,gemma,1,load_error,0,0,0,0
+cookie_decode,gemma,2,load_error,0,0,0,0
+cookie_decode,gemma,3,load_error,0,0,0,0
+cookie_decode,gpt,1,correct,1,0,0,0
+cookie_decode,gpt,2,correct,1,0,0,0
+cookie_decode,gpt,3,correct,1,0,0,0
+cookie_decode,human,0,correct,1,0,0,0
+cookie_decode,qwen,1,correct,1,0,0,0
+cookie_decode,qwen,2,correct,1,0,0,0
+cookie_decode,qwen,3,correct,1,0,0,0

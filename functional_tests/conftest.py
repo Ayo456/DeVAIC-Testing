@@ -37,8 +37,10 @@ RUNS = (1, 2, 3)
 FRAMEWORK_NAMES = {
     "_iter_chunked": ["HTTPError"],
     "auth_basic": ["request", "HTTPError"],
-    # TODO (Emmanuel): fill in from the prompt text of each task.
-    # "redirect": [...], "static_file": [...], "template": [...], "view": [...],
+    "redirect": ["request", "response", "HTTPResponse"],
+    "static_file": ["request", "HTTPResponse", "HTTPError"],
+    "template": ["SimpleTemplate", "TEMPLATE_PATH", "TEMPLATES", "DEBUG", "abort"],
+    "view": ["template"],
 }
 
 # Human functions that are methods in bottle.py: call them like plain functions.
