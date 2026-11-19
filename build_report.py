@@ -23,7 +23,10 @@ ORIGINS = [
     ("qwen", "Qwen2.5-Coder 32B", "Open-weight"),
     ("gemma", "Gemma 2 9B", "Open-weight"),
     ("gpt", "ChatGPT (gpt-4.1)", "Closed"),
-    ("gemini", "Gemini (web)", "Closed"),
+    # Kept apart: the web outputs used older prompts and settings, so pooling
+    # them with the API outputs would mix two different experiments.
+    ("gemini-3-flash", "Gemini 3 Flash (preview)", "Closed"),
+    ("gemini-web", "Gemini (web)", "Closed"),
 ]
 
 # One color per group (first three slots of the validated categorical

@@ -1,0 +1,4 @@
+# Python 3.10 is required: Bottle 0.12.19 does not import on Python 3.11+.
+bottle==0.12.19
+pytest==8.3.4
+pytest-timeout==2.3.1

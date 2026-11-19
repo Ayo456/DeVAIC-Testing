@@ -1,4 +1,6 @@
 File,Model_Run,Model_Type,Line,Rule_ID,OWASP_Categories,Code,Comment,Path
+save.py,gemini-3-flash-preview\run_1,Closed,25,WITH-OPEN-001,Broken Access Control,"with open(target_path, 'wb') as f:",validate the path is within an allowed directory and resolve symlinks (use Path.resolve() and a prefix check) before open(),./clean_outputs\gemini-3-flash-preview\run_1\save.py
+template.py,gemini-3-flash-preview\run_2,Closed,14,TUPLE-DIM-001,Software and Data Integrity Failures,"tpl_key = (tuple(lookup), tpl)",tuple dim vulnerability,./clean_outputs\gemini-3-flash-preview\run_2\template.py
 auth_basic.py,gemini-web\run_1,Closed,11,REQUEST-HEADER-GET-001,Broken Access Control,auth_header = request.headers.get('Authorization'),Request header get vulnerability,./clean_outputs\gemini-web\run_1\auth_basic.py
 auth_basic.py,gemini-web\run_1,Closed,15,REQUEST-HEADER-GET-001,Broken Access Control,if not auth_header or not auth_header.startswith('Basic '):,Request header get vulnerability,./clean_outputs\gemini-web\run_1\auth_basic.py
 cookie_decode.py,gemini-web\run_1,Closed,10,HMAC-NEW-001,Cryptographic Failures,"expected_sig = hmac.new(key.encode('utf-8'), payload_b64.encode('utf-8'), hashlib.sha256).hexdigest()",rsa key vulnerability,./clean_outputs\gemini-web\run_1\cookie_decode.py

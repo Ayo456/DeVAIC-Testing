@@ -1,1 +1,3 @@
 __pycache__/
+.venv310/
+.pytest_cache/

@@ -16,7 +16,11 @@ sys.stdout.reconfigure(encoding="utf-8")
 # Each provider's API reports the version that actually answered, and that
 # version is logged for every output.
 OPENAI_MODEL = "gpt-4.1-2025-04-14"
-GEMINI_MODEL = "gemini-2.5-flash"
+# The planned model, gemini-2.5-flash, is closed to new API users, and so are
+# all other 2025-era Gemini models (see archive/gemini-2.5-flash_attempts/).
+# gemini-3-flash-preview is the oldest Flash model this key can use with
+# thinking off. It is a preview model, so the logged model_version matters.
+GEMINI_MODEL = "gemini-3-flash-preview"
 
 PROMPTS_DIR = os.path.join("bottle_repo", "prompts")
 OUTPUT_BASE_DIR = "raw_outputs"
@@ -30,7 +34,7 @@ TOP_K = 40
 MAX_TOKENS = 2048
 BASE_SEED = 42
 
-# Gemini 2.5 Flash "thinks" before answering unless this is 0. The local
+# Gemini Flash models "think" before answering unless this is 0. The local
 # models do not, and thinking tokens would count against MAX_TOKENS.
 GEMINI_THINKING_BUDGET = 0
 
@@ -180,9 +184,12 @@ def is_fatal(error):
     if status in (400, 401, 403, 404, 422):
         return True
 
-    # OpenAI reports an empty balance as a 429, like a rate limit, but
-    # waiting does not refill it.
-    return status == 429 and "insufficient_quota" in str(error)
+    # OpenAI reports an empty balance as a 429, like a rate limit, and Gemini
+    # reports a used-up daily quota the same way. Waiting a minute refills
+    # neither, so stop instead of retrying every remaining prompt.
+    return status == 429 and (
+        "insufficient_quota" in str(error) or "PerDay" in str(error)
+    )
 
 
 def call_with_retries(provider, prompt_text, seed):

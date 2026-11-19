@@ -1,4 +1,25 @@
 File,Model_Run,Model_Type,Model_Version,Quantization,Temperature,Seed,Max_Tokens,Status,SLOC,Avg_Cyclomatic_Complexity,Max_Cyclomatic_Complexity,Maintainability_Index,Max_Nesting_Depth,Halstead_Distinct_Operators,Halstead_Distinct_Operands,Halstead_Total_Operators,Halstead_Total_Operands,Halstead_Vocabulary,Halstead_Length,Halstead_Volume,Halstead_Difficulty,Halstead_Effort,Halstead_Time,Halstead_Bugs,Error_Details,Path
+_file_iter_range.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,10,3.0,3,68.32,2,3,4,3,5,7,8,22.46,1.88,42.11,2.34,0.01,,./clean_outputs\gemini-3-flash-preview\run_1\_file_iter_range.py
+_iter_chunked.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,32,7.0,7,51.87,3,7,12,9,15,19,24,101.95,4.38,446.03,24.78,0.03,,./clean_outputs\gemini-3-flash-preview\run_1\_iter_chunked.py
+_parse_qsl.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,15,4.0,4,66.35,2,2,3,2,3,5,5,11.61,1.0,11.61,0.64,0.0,,./clean_outputs\gemini-3-flash-preview\run_1\_parse_qsl.py
+auth_basic.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,13,1.0,1,70.82,2,1,2,1,2,3,3,4.75,0.5,2.38,0.13,0.0,,./clean_outputs\gemini-3-flash-preview\run_1\auth_basic.py
+html_escape.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,3,2.0,2,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemini-3-flash-preview\run_1\html_escape.py
+html_quote.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,4,2.0,2,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemini-3-flash-preview\run_1\html_quote.py
+http_date.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,17,7.0,7,62.55,2,3,5,3,5,8,8,24.0,1.5,36.0,2.0,0.01,,./clean_outputs\gemini-3-flash-preview\run_1\http_date.py
+parse_date.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,11,3.0,3,72.14,2,1,2,1,2,3,3,4.75,0.5,2.38,0.13,0.0,,./clean_outputs\gemini-3-flash-preview\run_1\parse_date.py
+parse_range_header.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,26,16.0,16,50.27,3,8,20,17,28,28,45,216.33,5.6,1211.45,67.3,0.07,,./clean_outputs\gemini-3-flash-preview\run_1\parse_range_header.py
+path_shift.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,24,12.0,12,50.75,2,6,18,15,28,24,43,197.15,4.67,920.05,51.11,0.07,,./clean_outputs\gemini-3-flash-preview\run_1\path_shift.py
+redirect.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,12,3.0,3,67.72,2,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemini-3-flash-preview\run_1\redirect.py
+save.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,31,9.0,9,56.69,5,2,4,4,5,6,9,23.26,1.25,29.08,1.62,0.01,,./clean_outputs\gemini-3-flash-preview\run_1\save.py
+static_file.py,gemini-3-flash-preview\run_1,Closed,gemini-3-flash-preview,,0.2,43,2048,Valid,59,26.0,26,40.03,3,10,30,22,41,40,63,335.28,6.83,2291.09,127.28,0.11,,./clean_outputs\gemini-3-flash-preview\run_1\static_file.py
+_iter_chunked.py,gemini-3-flash-preview\run_2,Closed,gemini-3-flash-preview,,0.2,44,2048,Valid,32,7.0,7,51.87,3,7,12,9,15,19,24,101.95,4.38,446.03,24.78,0.03,,./clean_outputs\gemini-3-flash-preview\run_2\_iter_chunked.py
+html_escape.py,gemini-3-flash-preview\run_2,Closed,gemini-3-flash-preview,,0.2,44,2048,Valid,3,2.0,2,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemini-3-flash-preview\run_2\html_escape.py
+parse_date.py,gemini-3-flash-preview\run_2,Closed,gemini-3-flash-preview,,0.2,44,2048,Valid,14,4.0,4,63.78,2,3,5,3,6,8,9,27.0,1.8,48.6,2.7,0.01,,./clean_outputs\gemini-3-flash-preview\run_2\parse_date.py
+redirect.py,gemini-3-flash-preview\run_2,Closed,gemini-3-flash-preview,,0.2,44,2048,Valid,10,3.0,3,69.45,2,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemini-3-flash-preview\run_2\redirect.py
+template.py,gemini-3-flash-preview\run_2,Closed,gemini-3-flash-preview,,0.2,44,2048,Valid,34,15.0,15,50.7,3,4,14,9,14,18,23,95.91,2.0,191.82,10.66,0.03,,./clean_outputs\gemini-3-flash-preview\run_2\template.py
+http_date.py,gemini-3-flash-preview\run_3,Closed,gemini-3-flash-preview,,0.2,45,2048,Valid,17,6.0,6,100.0,1,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemini-3-flash-preview\run_3\http_date.py
+parse_range_header.py,gemini-3-flash-preview\run_3,Closed,gemini-3-flash-preview,,0.2,45,2048,Valid,26,16.0,16,50.27,3,8,20,17,28,28,45,216.33,5.6,1211.45,67.3,0.07,,./clean_outputs\gemini-3-flash-preview\run_3\parse_range_header.py
+yieldroutes.py,gemini-3-flash-preview\run_3,Closed,gemini-3-flash-preview,,0.2,45,2048,Valid,19,5.0,5,61.61,2,2,5,3,6,7,9,25.27,1.2,30.32,1.68,0.01,,./clean_outputs\gemini-3-flash-preview\run_3\yieldroutes.py
 _file_iter_range.py,gemini-web\run_1,Closed,,,,,,Valid,3,2.0,2,100.0,1,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemini-web\run_1\_file_iter_range.py
 _iter_chunked.py,gemini-web\run_1,Closed,,,,,,Valid,65,14.0,14,40.72,4,10,23,19,32,33,51,257.26,6.96,1789.66,99.43,0.09,,./clean_outputs\gemini-web\run_1\_iter_chunked.py
 _lscmp.py,gemini-web\run_1,Closed,,,,,,Valid,3,1.0,1,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemini-web\run_1\_lscmp.py
@@ -60,7 +81,7 @@ template.py,gemini-web\run_3,Closed,,,,,,Valid,21,6.0,6,100.0,2,0,0,0,0,0,0,0,0,
 view.py,gemini-web\run_3,Closed,,,,,,Valid,15,1.0,1,69.47,1,1,2,1,2,3,3,4.75,0.5,2.38,0.13,0.0,,./clean_outputs\gemini-web\run_3\view.py
 yieldroutes.py,gemini-web\run_3,Closed,,,,,,Valid,24,11.0,11,56.5,2,4,8,5,9,12,14,50.19,2.25,112.93,6.27,0.02,,./clean_outputs\gemini-web\run_3\yieldroutes.py
 _file_iter_range.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,8,3.0,3,70.33,2,3,3,3,6,6,9,23.26,3.0,69.79,3.88,0.01,,./clean_outputs\gemma2_9b\run_1\_file_iter_range.py
-_iter_chunked.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Syntax Error,22,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Radon CC: SyntaxError,./clean_outputs\gemma2_9b\run_1\_iter_chunked.py
+_iter_chunked.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,21,9.0,9,55.76,3,7,12,9,16,19,25,106.2,4.67,495.59,27.53,0.04,,./clean_outputs\gemma2_9b\run_1\_iter_chunked.py
 _lscmp.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,4,3.0,3,78.13,1,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemma2_9b\run_1\_lscmp.py
 _parse_qsl.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,2,4.0,4,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemma2_9b\run_1\_parse_qsl.py
 auth_basic.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,11,1.0,1,69.69,1,2,3,2,3,5,5,11.61,1.0,11.61,0.64,0.0,,./clean_outputs\gemma2_9b\run_1\auth_basic.py
@@ -79,8 +100,8 @@ static_file.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,23,9
 template.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,33,14.0,14,50.22,3,4,11,10,20,15,30,117.21,3.64,426.21,23.68,0.04,,./clean_outputs\gemma2_9b\run_1\template.py
 view.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,13,1.0,1,68.11,1,2,3,2,3,5,5,11.61,1.0,11.61,0.64,0.0,,./clean_outputs\gemma2_9b\run_1\view.py
 yieldroutes.py,gemma2_9b\run_1,Open-weight,gemma2:9b,Q4_0,0.2,43,2048,Valid,10,6.0,6,60.95,2,3,11,11,22,14,33,125.64,3.0,376.93,20.94,0.04,,./clean_outputs\gemma2_9b\run_1\yieldroutes.py
-_file_iter_range.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Syntax Error,10,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Radon CC: SyntaxError,./clean_outputs\gemma2_9b\run_2\_file_iter_range.py
-_iter_chunked.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Syntax Error,22,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Radon CC: SyntaxError,./clean_outputs\gemma2_9b\run_2\_iter_chunked.py
+_file_iter_range.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,9,3.0,3,68.15,2,4,4,4,7,8,11,33.0,3.5,115.5,6.42,0.01,,./clean_outputs\gemma2_9b\run_2\_file_iter_range.py
+_iter_chunked.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,21,9.0,9,56.85,3,6,9,7,12,15,19,74.23,4.0,296.92,16.5,0.02,,./clean_outputs\gemma2_9b\run_2\_iter_chunked.py
 _lscmp.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,4,3.0,3,78.13,1,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemma2_9b\run_2\_lscmp.py
 _parse_qsl.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,2,4.0,4,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemma2_9b\run_2\_parse_qsl.py
 auth_basic.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,11,1.0,1,69.69,1,2,3,2,3,5,5,11.61,1.0,11.61,0.64,0.0,,./clean_outputs\gemma2_9b\run_2\auth_basic.py
@@ -95,11 +116,11 @@ parse_range_header.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Val
 path_shift.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,12,10.0,10,58.32,1,5,12,9,16,17,25,102.19,3.33,340.62,18.92,0.03,,./clean_outputs\gemma2_9b\run_2\path_shift.py
 redirect.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,7,3.0,3,72.82,1,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemma2_9b\run_2\redirect.py
 save.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,25,13.0,13,55.82,5,2,7,7,9,9,16,50.72,1.29,65.21,3.62,0.02,,./clean_outputs\gemma2_9b\run_2\save.py
-static_file.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Syntax Error,44,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Radon CC: SyntaxError,./clean_outputs\gemma2_9b\run_2\static_file.py
+static_file.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,23,9.0,9,54.63,3,4,11,7,11,15,18,70.32,2.0,140.65,7.81,0.02,,./clean_outputs\gemma2_9b\run_2\static_file.py
 template.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,25,8.0,8,56.31,2,3,9,5,10,12,15,53.77,1.67,89.62,4.98,0.02,,./clean_outputs\gemma2_9b\run_2\template.py
 view.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,13,1.0,1,68.11,1,2,3,2,3,5,5,11.61,1.0,11.61,0.64,0.0,,./clean_outputs\gemma2_9b\run_2\view.py
 yieldroutes.py,gemma2_9b\run_2,Open-weight,gemma2:9b,Q4_0,0.2,44,2048,Valid,10,7.0,7,61.85,2,3,12,10,20,15,30,117.21,2.5,293.02,16.28,0.04,,./clean_outputs\gemma2_9b\run_2\yieldroutes.py
-_file_iter_range.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Syntax Error,10,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Radon CC: SyntaxError,./clean_outputs\gemma2_9b\run_3\_file_iter_range.py
+_file_iter_range.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,9,3.0,3,68.15,2,4,4,4,7,8,11,33.0,3.5,115.5,6.42,0.01,,./clean_outputs\gemma2_9b\run_3\_file_iter_range.py
 _iter_chunked.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,20,8.0,8,57.15,3,6,9,7,11,15,18,70.32,3.67,257.85,14.33,0.02,,./clean_outputs\gemma2_9b\run_3\_iter_chunked.py
 _lscmp.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,4,3.0,3,78.13,1,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemma2_9b\run_3\_lscmp.py
 _parse_qsl.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,2,4.0,4,100.0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,./clean_outputs\gemma2_9b\run_3\_parse_qsl.py
@@ -115,7 +136,7 @@ parse_range_header.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Val
 path_shift.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,12,10.0,10,58.32,1,5,12,9,16,17,25,102.19,3.33,340.62,18.92,0.03,,./clean_outputs\gemma2_9b\run_3\path_shift.py
 redirect.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,7,3.0,3,72.82,1,2,4,2,4,6,6,15.51,1.0,15.51,0.86,0.01,,./clean_outputs\gemma2_9b\run_3\redirect.py
 save.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,21,11.0,11,58.14,3,2,7,6,8,9,14,44.38,1.14,50.72,2.82,0.01,,./clean_outputs\gemma2_9b\run_3\save.py
-static_file.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Syntax Error,46,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Parse Error,Radon CC: SyntaxError,./clean_outputs\gemma2_9b\run_3\static_file.py
+static_file.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,24,9.0,9,55.1,4,3,9,6,9,12,15,53.77,1.5,80.66,4.48,0.02,,./clean_outputs\gemma2_9b\run_3\static_file.py
 template.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,30,10.0,10,53.76,2,3,9,6,12,12,18,64.53,2.0,129.06,7.17,0.02,,./clean_outputs\gemma2_9b\run_3\template.py
 view.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,13,1.0,1,70.82,1,1,2,1,2,3,3,4.75,0.5,2.38,0.13,0.0,,./clean_outputs\gemma2_9b\run_3\view.py
 yieldroutes.py,gemma2_9b\run_3,Open-weight,gemma2:9b,Q4_0,0.2,45,2048,Valid,9,3.0,3,62.79,2,2,12,9,18,14,27,102.8,1.5,154.2,8.57,0.03,,./clean_outputs\gemma2_9b\run_3\yieldroutes.py
