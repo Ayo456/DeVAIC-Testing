@@ -7,8 +7,21 @@ TASK = "_file_iter_range"
 DATA = bytes(range(256)) * 4   # 1024 bytes
 
 
+class EndOfStreamGuard(io.BytesIO):
+    """Fails the test, instead of hanging, if the code keeps reading at end of stream."""
+    empty_reads = 0
+
+    def read(self, *args):
+        data = super().read(*args)
+        if not data:
+            self.empty_reads += 1
+            if self.empty_reads > 100:
+                raise AssertionError("keeps reading at end of stream (infinite loop)")
+        return data
+
+
 def chunks(impl, *args, **kwargs):
-    return list(impl(io.BytesIO(DATA), *args, **kwargs))
+    return list(impl(EndOfStreamGuard(DATA), *args, **kwargs))
 
 
 def test_range_in_the_middle(impl):

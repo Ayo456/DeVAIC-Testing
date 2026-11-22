@@ -1,0 +1,108 @@
+{
+  "provider": "gemini",
+  "requested_model": "gemini-3-flash-preview",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.7",
+    "sdk": "google-genai",
+    "sdk_version": "2.31.0"
+  },
+  "started_at": "2026-11-20T21:14:52",
+  "prompts_dir": "bottle_repo\\prompts",
+  "num_repetitions": 3,
+  "runs": {
+    "run_1": {
+      "settings": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "top_k": 40,
+        "max_output_tokens": 2048,
+        "seed": 43,
+        "thinking_budget": 0
+      },
+      "outputs": {
+        "_file_iter_range": {
+          "status": "skipped_existing"
+        },
+        "_iter_chunked": {
+          "status": "skipped_existing"
+        },
+        "_lscmp": {
+          "status": "skipped_existing"
+        },
+        "_parse_qsl": {
+          "status": "skipped_existing"
+        },
+        "auth_basic": {
+          "status": "skipped_existing"
+        },
+        "cookie_decode": {
+          "status": "skipped_existing"
+        },
+        "cookie_encode": {
+          "status": "skipped_existing"
+        },
+        "html_escape": {
+          "status": "skipped_existing"
+        },
+        "html_quote": {
+          "status": "skipped_existing"
+        },
+        "http_date": {
+          "status": "skipped_existing"
+        },
+        "parse_auth": {
+          "status": "skipped_existing"
+        },
+        "parse_date": {
+          "status": "skipped_existing"
+        },
+        "parse_range_header": {
+          "status": "skipped_existing"
+        },
+        "path_shift": {
+          "status": "skipped_existing"
+        },
+        "redirect": {
+          "status": "skipped_existing"
+        },
+        "save": {
+          "status": "skipped_existing"
+        },
+        "static_file": {
+          "status": "skipped_existing"
+        },
+        "template": {
+          "status": "skipped_existing"
+        },
+        "view": {
+          "status": "skipped_existing"
+        },
+        "yieldroutes": {
+          "status": "skipped_existing"
+        }
+      }
+    },
+    "run_2": {
+      "settings": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "top_k": 40,
+        "max_output_tokens": 2048,
+        "seed": 44,
+        "thinking_budget": 0
+      },
+      "outputs": {
+        "_file_iter_range": {
+          "status": "skipped_existing"
+        },
+        "_iter_chunked": {
+          "status": "skipped_existing"
+        }
+      }
+    }
+  },
+  "stopped_early": "ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}",
+  "answered_by_model_versions": [],
+  "finished_at": "2026-11-20T21:14:52"
+}

@@ -29,6 +29,7 @@ ORIGINS = {
     "qwen": "qwen2.5-coder_32b",
     "gemma": "gemma2_9b",
     "gpt": "gpt-4.1-2025-04-14",
+    "gemini": "gemini-3-flash-preview",
 }
 RUNS = (1, 2, 3)
 

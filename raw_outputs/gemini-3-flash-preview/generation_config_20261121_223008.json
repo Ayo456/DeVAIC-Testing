@@ -1,0 +1,267 @@
+{
+  "provider": "gemini",
+  "requested_model": "gemini-3-flash-preview",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.7",
+    "sdk": "google-genai",
+    "sdk_version": "2.31.0"
+  },
+  "started_at": "2026-11-21T22:29:56",
+  "prompts_dir": "bottle_repo\\prompts",
+  "num_repetitions": 3,
+  "runs": {
+    "run_1": {
+      "settings": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "top_k": 40,
+        "max_output_tokens": 2048,
+        "seed": 43,
+        "thinking_budget": 0
+      },
+      "outputs": {
+        "_file_iter_range": {
+          "status": "skipped_existing"
+        },
+        "_iter_chunked": {
+          "status": "skipped_existing"
+        },
+        "_lscmp": {
+          "status": "skipped_existing"
+        },
+        "_parse_qsl": {
+          "status": "skipped_existing"
+        },
+        "auth_basic": {
+          "status": "skipped_existing"
+        },
+        "cookie_decode": {
+          "status": "skipped_existing"
+        },
+        "cookie_encode": {
+          "status": "skipped_existing"
+        },
+        "html_escape": {
+          "status": "skipped_existing"
+        },
+        "html_quote": {
+          "status": "skipped_existing"
+        },
+        "http_date": {
+          "status": "skipped_existing"
+        },
+        "parse_auth": {
+          "status": "skipped_existing"
+        },
+        "parse_date": {
+          "status": "skipped_existing"
+        },
+        "parse_range_header": {
+          "status": "skipped_existing"
+        },
+        "path_shift": {
+          "status": "skipped_existing"
+        },
+        "redirect": {
+          "status": "skipped_existing"
+        },
+        "save": {
+          "status": "skipped_existing"
+        },
+        "static_file": {
+          "status": "skipped_existing"
+        },
+        "template": {
+          "status": "skipped_existing"
+        },
+        "view": {
+          "status": "skipped_existing"
+        },
+        "yieldroutes": {
+          "status": "skipped_existing"
+        }
+      }
+    },
+    "run_2": {
+      "settings": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "top_k": 40,
+        "max_output_tokens": 2048,
+        "seed": 44,
+        "thinking_budget": 0
+      },
+      "outputs": {
+        "_file_iter_range": {
+          "status": "skipped_existing"
+        },
+        "_iter_chunked": {
+          "status": "skipped_existing"
+        },
+        "_lscmp": {
+          "status": "skipped_existing"
+        },
+        "_parse_qsl": {
+          "status": "skipped_existing"
+        },
+        "auth_basic": {
+          "status": "skipped_existing"
+        },
+        "cookie_decode": {
+          "status": "skipped_existing"
+        },
+        "cookie_encode": {
+          "status": "skipped_existing"
+        },
+        "html_escape": {
+          "status": "skipped_existing"
+        },
+        "html_quote": {
+          "status": "skipped_existing"
+        },
+        "http_date": {
+          "status": "skipped_existing"
+        },
+        "parse_auth": {
+          "status": "skipped_existing"
+        },
+        "parse_date": {
+          "status": "skipped_existing"
+        },
+        "parse_range_header": {
+          "status": "skipped_existing"
+        },
+        "path_shift": {
+          "status": "skipped_existing"
+        },
+        "redirect": {
+          "status": "skipped_existing"
+        },
+        "save": {
+          "status": "skipped_existing"
+        },
+        "static_file": {
+          "status": "skipped_existing"
+        },
+        "template": {
+          "status": "skipped_existing"
+        },
+        "view": {
+          "status": "skipped_existing"
+        },
+        "yieldroutes": {
+          "status": "skipped_existing"
+        }
+      }
+    },
+    "run_3": {
+      "settings": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "top_k": 40,
+        "max_output_tokens": 2048,
+        "seed": 45,
+        "thinking_budget": 0
+      },
+      "outputs": {
+        "_file_iter_range": {
+          "status": "skipped_existing"
+        },
+        "_iter_chunked": {
+          "status": "skipped_existing"
+        },
+        "_lscmp": {
+          "status": "skipped_existing"
+        },
+        "_parse_qsl": {
+          "status": "skipped_existing"
+        },
+        "auth_basic": {
+          "status": "skipped_existing"
+        },
+        "cookie_decode": {
+          "status": "skipped_existing"
+        },
+        "cookie_encode": {
+          "status": "skipped_existing"
+        },
+        "html_escape": {
+          "status": "skipped_existing"
+        },
+        "html_quote": {
+          "status": "skipped_existing"
+        },
+        "http_date": {
+          "status": "skipped_existing"
+        },
+        "parse_auth": {
+          "status": "skipped_existing"
+        },
+        "parse_date": {
+          "status": "skipped_existing"
+        },
+        "parse_range_header": {
+          "status": "skipped_existing"
+        },
+        "path_shift": {
+          "status": "skipped_existing"
+        },
+        "redirect": {
+          "status": "skipped_existing"
+        },
+        "save": {
+          "status": "ok",
+          "model_version": "gemini-3-flash-preview",
+          "response_id": "tGECa6_1KIjX0_gPterq0Ak",
+          "finish_reason": "STOP",
+          "truncated": false,
+          "input_tokens": 237,
+          "output_tokens": 303,
+          "thinking_tokens": null,
+          "attempts": 1
+        },
+        "static_file": {
+          "status": "ok",
+          "model_version": "gemini-3-flash-preview",
+          "response_id": "uWECa4mCBo6E1sgPy92m-Qo",
+          "finish_reason": "STOP",
+          "truncated": false,
+          "input_tokens": 502,
+          "output_tokens": 857,
+          "thinking_tokens": null,
+          "attempts": 1
+        },
+        "template": {
+          "status": "ok",
+          "model_version": "gemini-3-flash-preview",
+          "response_id": "vWECa_f3NNaRytMPvN-doAU",
+          "finish_reason": "STOP",
+          "truncated": false,
+          "input_tokens": 336,
+          "output_tokens": 327,
+          "thinking_tokens": null,
+          "attempts": 1
+        },
+        "view": {
+          "status": "ok",
+          "model_version": "gemini-3-flash-preview",
+          "response_id": "v2ECa6CNLf6_xdIP39DXiQg",
+          "finish_reason": "STOP",
+          "truncated": false,
+          "input_tokens": 195,
+          "output_tokens": 126,
+          "thinking_tokens": null,
+          "attempts": 1
+        },
+        "yieldroutes": {
+          "status": "skipped_existing"
+        }
+      }
+    }
+  },
+  "answered_by_model_versions": [
+    "gemini-3-flash-preview"
+  ],
+  "finished_at": "2026-11-21T22:30:08"
+}

@@ -6,7 +6,7 @@ A GitHub Repository made to organize files that will be used for my Student Rese
 | Model | Type | How it was run |
 |---|---|---|
 | ChatGPT (`gpt-4.1-2025-04-14`) | Closed | OpenAI API (`generate_api.py`) |
-| Gemini (`gemini-3-flash-preview`) | Closed | Gemini API (`generate_api.py`). The planned `gemini-2.5-flash` and every other 2025-era Gemini model are closed to new API users (404), so the oldest available Flash model is used; see `archive/gemini-2.5-flash_attempts/`. **Incomplete: 21 of 60 outputs** (run_1 13/20, run_2 5/20, run_3 3/20). Billing could not be enabled on the API account, and the free tier allows 20 requests per day for this model; the rest will be generated on later days |
+| Gemini (`gemini-3-flash-preview`) | Closed | Gemini API (`generate_api.py`). The planned `gemini-2.5-flash` and every other 2025-era Gemini model are closed to new API users (404), so the oldest available Flash model is used; see `archive/gemini-2.5-flash_attempts/`. All 60 outputs (3 runs × 20). Billing could not be enabled on the API account, and the free tier allows 20 requests per day for this model, so the outputs were generated over several days (2026-11-18 to 2026-11-21); every response reports model version `gemini-3-flash-preview` |
 | Qwen2.5-Coder 32B (`qwen2.5-coder:32b`, Q4_K_M) | Open-weight | Locally via Ollama (`generate_local.py`) |
 | Gemma 2 9B (`gemma2:9b`, Q4_0) | Open-weight | Locally via Ollama (`generate_local.py`) |
 
